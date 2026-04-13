@@ -1,2 +1,6 @@
 print("hello world")
 print("welcome to python programming")
+print("this is my first python program")
+print("python is a great programming language")
+print("i am learning python")
+print("python is easy to learn")
